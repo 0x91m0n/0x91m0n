@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="184" viewBox="0 0 440 184" role="img" aria-label="0x91m0n Profile">
+  <rect x="0.75" y="0.75" width="438.5" height="182.5" rx="12" fill="#f4f5fa" stroke="#2e7de9" stroke-width="1.5" />
+  <path d="M 1 12 A 11 11 0 0 1 12 1 H 428 A 11 11 0 0 1 439 12 V 30 H 1 Z" fill="#e6e9f2" />
+  <line x1="1" y1="30" x2="439" y2="30" stroke="#cfd5e6" />
+  <circle cx="16" cy="15.5" r="3.5" fill="#387068" />
+  <text x="26" y="19" fill="#4c5475" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">0x91m0n</text>
+  <text x="24" y="74" fill="#1f2335" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">0x91m0n</text>
+  <text x="24" y="106" fill="#4c5475" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Делаю утилиты под себя — Android,</text>
+  <text x="24" y="126" fill="#4c5475" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">3D-печать и мелкое железо.</text>
+  <text x="24" y="158" fill="#007197" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">TG: @gnomecore · ANDROID · 3D · IOT</text>
+</svg>

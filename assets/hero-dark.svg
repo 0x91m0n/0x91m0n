@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="184" viewBox="0 0 840 184" role="img" aria-label="0x91m0n Profile">
+  <rect x="0.75" y="0.75" width="838.5" height="182.5" rx="12" fill="#1a1b26" stroke="#7aa2f7" stroke-width="1.5" />
+  <path d="M 1 12 A 11 11 0 0 1 12 1 H 828 A 11 11 0 0 1 839 12 V 32 H 1 Z" fill="#161722" />
+  <line x1="1" y1="32" x2="839" y2="32" stroke="#2f334d" />
+  <circle cx="18" cy="16.5" r="4" fill="#9ece6a" />
+  <text x="30" y="20.5" fill="#9aa5ce" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">0x91m0n</text>
+  <text x="822" y="20.5" text-anchor="end" fill="#7aa2f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">~</text>
+
+  <text x="32" y="82" fill="#d5dcfa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.4">0x91m0n</text>
+  <text x="32" y="114" fill="#9aa5ce" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Делаю утилиты под себя — Android, 3D-печать и мелкое железо.</text>
+  <text x="32" y="146" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">ANDROID · QUEST 3 · ESP-01</text>
+
+  <rect x="598" y="48" width="212" height="114" rx="8" fill="#161722" stroke="#2f334d" />
+  <text x="614" y="74" fill="#656e94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">focus</text>
+  <text x="794" y="74" text-anchor="end" fill="#d5dcfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Android · 3D · IoT</text>
+  <line x1="614" y1="88" x2="794" y2="88" stroke="#2f334d" />
+  <text x="614" y="110" fill="#656e94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">telegram</text>
+  <text x="794" y="110" text-anchor="end" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">@gnomecore</text>
+  <line x1="614" y1="124" x2="794" y2="124" stroke="#2f334d" />
+  <text x="614" y="146" fill="#9ece6a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">● online · 2022–2026</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="36" viewBox="0 0 172 36" role="img" aria-label="Все репозитории">
+  <rect x="0.5" y="0.5" width="171" height="35" rx="8" fill="#f4f5fa" stroke="#cfd5e6" />
+  <rect x="14" y="15" width="6" height="6" rx="1.5" fill="#007197" />
+  <text x="28" y="22.5" fill="#1f2335" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Все репозитории</text>
+</svg>

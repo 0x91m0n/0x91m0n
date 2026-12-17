@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="104" viewBox="0 0 840 104" role="img" aria-label="Tech stack">
+  <rect x="0.5" y="0.5" width="839" height="103" rx="10" fill="#1a1b26" stroke="#2f334d" />
+  <path d="M 1 10 A 9 9 0 0 1 10 1 H 830 A 9 9 0 0 1 839 10 V 28 H 1 Z" fill="#161722" />
+  <line x1="1" y1="28" x2="839" y2="28" stroke="#2f334d" />
+  <text x="16" y="18.5" fill="#656e94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">btop — stack</text>
+  
+      <text x="24" y="58" fill="#d5dcfa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Android</text>
+      <text x="24" y="80" fill="#9aa5ce" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Kotlin · Java · Glyph SDK</text>
+      <text x="230" y="58" fill="#d5dcfa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">3D и Spatial</text>
+      <text x="230" y="80" fill="#9aa5ce" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Quest 3 · COLMAP · STL</text>
+      <text x="440" y="58" fill="#d5dcfa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Desktop</text>
+      <text x="440" y="80" fill="#9aa5ce" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">TypeScript · Svelte · Tauri</text>
+      <text x="644" y="58" fill="#d5dcfa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Hardware</text>
+      <text x="644" y="80" fill="#9aa5ce" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">C++ · ESP-01 · Magisk NFC</text>
+</svg>
